@@ -1,6 +1,6 @@
 [[Home]]
 
-### 1.13 and Up
+### 1.20.1 and Up
 1. Setup
   * [Getting Started](https://github.com/Abhinav2011VS/CTL-CustomTNTLibMod/wiki/Getting-Started-%5B1.13-to-1.18.2%5D)
   * [Getting Started on JEI 10+](https://github.com/Abhinav2011VS/CTL-CustomTNTLibMod/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D)
